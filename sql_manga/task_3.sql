@@ -1,1 +1,3 @@
--- Exercice 3
+SELECT prenom, nom, ville
+FROM clients
+WHERE ville IN ('Lyon', 'Bordeaux');
